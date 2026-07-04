@@ -23,8 +23,8 @@
 
 ## Скриншот приложения
 
-![Скриншот TodoList](Screenshots/Снимок.png)
-![Скриншот TodoList](Screenshots/Снимок2.png)
+![Скриншот TodoList](Screenshots/Снимок.PNG)
+![Скриншот TodoList](Screenshots/Снимок2.PNG)
 
 ## Студент:
 
